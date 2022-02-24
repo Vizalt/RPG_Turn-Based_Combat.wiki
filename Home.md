@@ -1,1 +1,1 @@
-Welcome to the RPG_Turn-Based_Combat wiki!
+Welcome to the RPG Turn-Based Combat wiki!
